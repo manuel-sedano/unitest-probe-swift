@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/master.swiftdeps"
+  },
+  "/home/user/unitest-probe-swift/Sources/UnitestProbeSwift/TaskService.swift": {
+    "dependencies": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/TaskService.d",
+    "object": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/TaskService.swift.o",
+    "swiftmodule": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/TaskService~partial.swiftmodule",
+    "swift-dependencies": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/TaskService.swiftdeps"
+  }
+}
