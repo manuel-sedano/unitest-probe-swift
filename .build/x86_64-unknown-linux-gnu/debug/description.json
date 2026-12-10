@@ -1,0 +1,702 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.xctest",
+      "packagePath" : "/home/user/unitest-probe-swift",
+      "productName" : "UnitestProbeSwiftPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+    "UnitestProbeSwiftPackageDiscoveredTests"
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.UnitestProbeSwift-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc",
+      "fileList" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/sources",
+      "importPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/Sources/UnitestProbeSwift/TaskService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/swift-version--734B50BC181C59E2.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "UnitestProbeSwift",
+      "moduleOutputPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwift.swiftmodule",
+      "objects" : [
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/TaskService.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "unitest_probe_swift",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/TaskService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwift.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/user/unitest-probe-swift/Sources/UnitestProbeSwift/TaskService.swift"
+      ],
+      "tempsPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.UnitestProbeSwiftPackageDiscoveredTests-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc",
+      "fileList" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/sources",
+      "importPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.derived/UnitestProbeSwiftTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.derived/all-discovered-tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/swift-version--734B50BC181C59E2.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwiftTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "UnitestProbeSwiftPackageDiscoveredTests",
+      "moduleOutputPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwiftPackageDiscoveredTests.swiftmodule",
+      "objects" : [
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/UnitestProbeSwiftTests.swift.o",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/all-discovered-tests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "unitest_probe_swift",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/UnitestProbeSwiftTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/all-discovered-tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwiftPackageDiscoveredTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.derived/UnitestProbeSwiftTests.swift",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.derived/all-discovered-tests.swift"
+      ],
+      "tempsPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.UnitestProbeSwiftPackageTests-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc",
+      "fileList" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.build/sources",
+      "importPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/swift-version--734B50BC181C59E2.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwiftTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwiftPackageDiscoveredTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "UnitestProbeSwiftPackageTests",
+      "moduleOutputPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwiftPackageTests.swiftmodule",
+      "objects" : [
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "unitest_probe_swift",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwiftPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.UnitestProbeSwiftTests-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc",
+      "fileList" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/sources",
+      "importPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceChainedOperations_subtask_9_1Tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceEdgeFlow_subtask_9_2Tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/swift-version--734B50BC181C59E2.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwift.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "UnitestProbeSwiftTests",
+      "moduleOutputPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwiftTests.swiftmodule",
+      "objects" : [
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceChainedOperations_subtask_9_1Tests.swift.o",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceEdgeFlow_subtask_9_2Tests.swift.o",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j4",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "unitest_probe_swift",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceChainedOperations_subtask_9_1Tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceEdgeFlow_subtask_9_2Tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwiftTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceChainedOperations_subtask_9_1Tests.swift",
+        "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceEdgeFlow_subtask_9_2Tests.swift",
+        "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceTests.swift"
+      ],
+      "tempsPath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "UnitestProbeSwift" : [
+      "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc",
+      "-module-name",
+      "UnitestProbeSwift",
+      "-package-name",
+      "unitest_probe_swift",
+      "-incremental",
+      "-c",
+      "/home/user/unitest-probe-swift/Sources/UnitestProbeSwift/TaskService.swift",
+      "-I",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "unitest_probe_swift",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc"
+    ],
+    "UnitestProbeSwiftPackageDiscoveredTests" : [
+      "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc",
+      "-module-name",
+      "UnitestProbeSwiftPackageDiscoveredTests",
+      "-package-name",
+      "unitest_probe_swift",
+      "-incremental",
+      "-c",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.derived/UnitestProbeSwiftTests.swift",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.derived/all-discovered-tests.swift",
+      "-I",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "unitest_probe_swift",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc"
+    ],
+    "UnitestProbeSwiftPackageTests" : [
+      "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc",
+      "-module-name",
+      "UnitestProbeSwiftPackageTests",
+      "-package-name",
+      "unitest_probe_swift",
+      "-incremental",
+      "-c",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.derived/runner.swift",
+      "-I",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "unitest_probe_swift",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc"
+    ],
+    "UnitestProbeSwiftTests" : [
+      "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc",
+      "-module-name",
+      "UnitestProbeSwiftTests",
+      "-package-name",
+      "unitest_probe_swift",
+      "-incremental",
+      "-c",
+      "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceChainedOperations_subtask_9_1Tests.swift",
+      "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceEdgeFlow_subtask_9_2Tests.swift",
+      "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceTests.swift",
+      "-I",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j4",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "unitest_probe_swift",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "UnitestProbeSwift" : [
+
+    ],
+    "UnitestProbeSwiftPackageDiscoveredTests" : [
+      "UnitestProbeSwiftTests",
+      "UnitestProbeSwift"
+    ],
+    "UnitestProbeSwiftPackageTests" : [
+      "UnitestProbeSwiftPackageDiscoveredTests",
+      "UnitestProbeSwiftTests",
+      "UnitestProbeSwift"
+    ],
+    "UnitestProbeSwiftTests" : [
+      "UnitestProbeSwift"
+    ]
+  },
+  "testDiscoveryCommands" : {
+    "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.derived/all-discovered-tests.swift" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceChainedOperations_subtask_9_1Tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceEdgeFlow_subtask_9_2Tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests.swift.o"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.derived/UnitestProbeSwiftTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.derived/all-discovered-tests.swift"
+        }
+      ]
+    }
+  },
+  "testEntryPointCommands" : {
+    "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.derived/runner.swift" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/Modules/UnitestProbeSwiftPackageDiscoveredTests.swiftmodule"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "writeCommands" : {
+    "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/Sources/UnitestProbeSwift/TaskService.swift"
+        }
+      ],
+      "outputFilePath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/sources"
+    },
+    "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.derived/UnitestProbeSwiftTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.derived/all-discovered-tests.swift"
+        }
+      ],
+      "outputFilePath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/sources"
+    },
+    "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.build/sources"
+    },
+    "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/TaskService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwift.build/UnitestProbeSwift.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/UnitestProbeSwiftPackageDiscoveredTests.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/UnitestProbeSwiftTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageDiscoveredTests.build/all-discovered-tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.build/UnitestProbeSwiftPackageTests.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceChainedOperations_subtask_9_1Tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceEdgeFlow_subtask_9_2Tests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/UnitestProbeSwiftTests.swiftmodule.o"
+        }
+      ],
+      "outputFilePath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftPackageTests.product/Objects.LinkFileList"
+    },
+    "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceChainedOperations_subtask_9_1Tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceEdgeFlow_subtask_9_2Tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceTests.swift"
+        }
+      ],
+      "outputFilePath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/sources"
+    },
+    "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/swift-version--734B50BC181C59E2.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/usr/local/swift-6.0.3-RELEASE-ubuntu22.04/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/swift-version--734B50BC181C59E2.txt"
+    }
+  }
+}
