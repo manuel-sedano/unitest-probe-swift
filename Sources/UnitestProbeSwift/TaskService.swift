@@ -7,12 +7,22 @@ public struct TaskItem: Equatable {
         self.id = id; self.title = title; self.completed = completed
     }
 }
+public enum TaskServiceError: Error, Equatable {
+    case taskNotFound
+}
+
 public final class TaskService {
     private var items: [TaskItem] = []
     public init() {}
     public func add(title: String) -> TaskItem {
         let item = TaskItem(id: UUID().uuidString, title: title)
         items.append(item); return item
+    }
+    public func complete(id: String) throws {
+        guard let index = items.firstIndex(where: { $0.id == id }) else {
+            throw TaskServiceError.taskNotFound
+        }
+        items[index].completed = true
     }
     public func list() -> [TaskItem] { items }
 }
