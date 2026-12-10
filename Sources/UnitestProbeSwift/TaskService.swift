@@ -15,4 +15,16 @@ public final class TaskService {
         items.append(item); return item
     }
     public func list() -> [TaskItem] { items }
+
+    /// Removes the task with the supplied identifier.
+    /// - Returns: `true` when a matching task was removed; otherwise, `false`.
+    @discardableResult
+    public func remove(id: String) -> Bool {
+        guard let index = items.firstIndex(where: { $0.id == id }) else {
+            return false
+        }
+
+        items.remove(at: index)
+        return true
+    }
 }
