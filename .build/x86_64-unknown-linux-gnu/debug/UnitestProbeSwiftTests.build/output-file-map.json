@@ -1,0 +1,23 @@
+{
+  "": {
+    "swift-dependencies": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/master.swiftdeps"
+  },
+  "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceTests.swift": {
+    "dependencies": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests.d",
+    "object": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests.swift.o",
+    "swiftmodule": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests~partial.swiftmodule",
+    "swift-dependencies": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests.swiftdeps"
+  },
+  "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceTests_subtask_10_1.swift": {
+    "dependencies": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests_subtask_10_1.d",
+    "object": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests_subtask_10_1.swift.o",
+    "swiftmodule": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests_subtask_10_1~partial.swiftmodule",
+    "swift-dependencies": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests_subtask_10_1.swiftdeps"
+  },
+  "/home/user/unitest-probe-swift/Tests/UnitestProbeSwiftTests/TaskServiceTests_subtask_10_2.swift": {
+    "dependencies": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests_subtask_10_2.d",
+    "object": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests_subtask_10_2.swift.o",
+    "swiftmodule": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests_subtask_10_2~partial.swiftmodule",
+    "swift-dependencies": "/home/user/unitest-probe-swift/.build/x86_64-unknown-linux-gnu/debug/UnitestProbeSwiftTests.build/TaskServiceTests_subtask_10_2.swiftdeps"
+  }
+}
