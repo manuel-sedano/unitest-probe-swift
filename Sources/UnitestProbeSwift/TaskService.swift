@@ -12,7 +12,11 @@ public final class TaskService {
     public init() {}
     public func add(title: String) -> TaskItem {
         let item = TaskItem(id: UUID().uuidString, title: title)
-        items.append(item); return item
+        guard !title.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
+            return item
+        }
+        items.append(item)
+        return item
     }
     public func list() -> [TaskItem] { items }
 }
