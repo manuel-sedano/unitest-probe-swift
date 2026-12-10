@@ -15,4 +15,32 @@ public final class TaskService {
         items.append(item); return item
     }
     public func list() -> [TaskItem] { items }
+
+    @discardableResult
+    public func complete(id: String) -> Bool {
+        guard let index = items.firstIndex(where: { $0.id == id }) else {
+            return false
+        }
+        items[index].completed = true
+        return true
+    }
+
+    @discardableResult
+    public func rename(id: String, title: String) -> Bool {
+        guard !title.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
+              let index = items.firstIndex(where: { $0.id == id }) else {
+            return false
+        }
+        items[index].title = title
+        return true
+    }
+
+    @discardableResult
+    public func delete(id: String) -> Bool {
+        guard let index = items.firstIndex(where: { $0.id == id }) else {
+            return false
+        }
+        items.remove(at: index)
+        return true
+    }
 }
