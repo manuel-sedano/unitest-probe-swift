@@ -14,5 +14,16 @@ public final class TaskService {
         let item = TaskItem(id: UUID().uuidString, title: title)
         items.append(item); return item
     }
+    public enum CompletionError: Error, Equatable {
+        case taskNotFound(id: String)
+    }
+
+    public func complete(id: String) throws {
+        guard let index = items.firstIndex(where: { $0.id == id }) else {
+            throw CompletionError.taskNotFound(id: id)
+        }
+        items[index].completed = true
+    }
+
     public func list() -> [TaskItem] { items }
 }
