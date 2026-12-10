@@ -15,4 +15,12 @@ public final class TaskService {
         items.append(item); return item
     }
     public func list() -> [TaskItem] { items }
+    @discardableResult
+    public func remove(id: String) -> Bool {
+        guard let index = items.firstIndex(where: { $0.id == id }) else {
+            return false
+        }
+        items.remove(at: index)
+        return true
+    }
 }
